@@ -1,0 +1,38 @@
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+#maintheme {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-top: 20px;
+    justify-content: center; 
+}
+
+.from, .to {
+    border: 1px solid black;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+}
+#currency{
+    margin: 0px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    background-color:palegreen;
+}
+#amount{
+    margin: 0px;
+    margin-top: 0px;
+}
+#input{
+    margin-top :20px;
+}
